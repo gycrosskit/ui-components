@@ -3,7 +3,7 @@
 ===/Users/guoyang/.codex/worktrees/aoci-ui-components/ui-components/===
 .gitattributes[FC3T]: F:统一文本检出行尾为 LF，以维持 AOCI 的跨平台原始字节基线 | R:- | A:- | S:-
 .gitignore[FC3T]: F:排除构建缓存、IDE 文件、本地 CI 脚本副本和本机 MCP 配置 | R:- | A:- | S:-
-AGENTS.md[SG6S]: F:定义控件兼容、项目验证与 AOCI 完整认知维护规则 | R:code:README.md,code:docs/开发与验证.md | A:aoci_rules,aoci_overview,aoci_maintain | S:-
+AGENTS.md[SG6T]: F:规定 Kuikly 控件兼容边界、受控验证、任务授权与按证据维护 AOCI 索引 | R:code:README.md,code:docs/开发与验证.md | A:aoci_rules,aoci_overview,aoci_maintain | S:保留包名与既有 API，不引入第二套 CMP UI 或 Kotlin runtime，源码测试、设备与远程消费分别验收
 LICENSE[SS2M]: F:保存公共控件分发使用的 Apache 2.0 许可 | R:- | A:- | S:-
 README.md[SG6T]: F:说明 Kuikly 公共控件定位、主题注入、三端接线和正式 Maven 坐标 | R:code:docs/功能与平台差异.md,code:docs/开发与验证.md | A:ProvideKuiklyTheme,AppText | S:保持既有包名，宿主统一选择 Kuikly 与 Renderer
 build.gradle.kts[FV4T]: F:通过版本目录声明插件，并为 Maven POM 写入统一坐标与许可 | R:code:gradle/libs.versions.toml,code:ui-components/build.gradle.kts | A:GROUP,VERSION | S:-
